@@ -1,0 +1,7 @@
+Model,Test Precision,Test Recall,Test F1,Test MCC,Test PR-AUC,Artifact Size (KB),ESP32 Feasible
+Logistic Regression (F1),0.6429,0.1765,0.2769,0.3261,0.4735,0.05,Yes
+Decision Tree (Depth 6),1.0,0.8627,0.9263,0.9266,0.8944,4.04,Yes
+Compact Random Forest (15t),1.0,0.7843,0.8791,0.8823,0.8982,101.11,Yes
+MLP INT8 (TFLite Micro),0.6552,0.7451,0.6972,0.6874,0.7496,4.61,Yes
+Full Random Forest (90t),1.0,0.8039,0.8913,0.8935,0.9172,2061.52,Heavy (Benchmark)
+Gradient Boosting (100t),1.0,0.8431,0.9149,0.9157,0.9207,53.32,Heavy (Benchmark)
